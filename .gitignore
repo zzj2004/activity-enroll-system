@@ -1,0 +1,8 @@
+﻿node_modules/
+__pycache__/
+venv/
+*.pyc
+backend/activity_system.db
+logs/
+.DS_Store
+Thumbs.db

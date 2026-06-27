@@ -1,0 +1,45 @@
+﻿graph ActivityEnrollmentUseCase {
+  graph [fontname="Microsoft YaHei", fontsize=12, rankdir=LR];
+  node [fontname="Microsoft YaHei", fontsize=11, shape=box, style="rounded", color="#1f77b4", fillcolor="#eaf3ff", fill=true];
+  edge [fontname="Microsoft YaHei", fontsize=10];
+
+  subgraph cluster_legend {
+    label="图例"; fontsize=12; style=dashed; color=gray;
+    actor [shape=none, label="参与者", image=""];
+    uc [label="用例"];
+  }
+
+  user [shape=none, label="用户\n(参与者)", image=""];
+  admin [shape=none, label="管理员\n(参与者)", image=""];
+
+  UC01 [label="UC-01 浏览活动列表"];
+  UC02 [label="UC-02 查看活动详情"];
+  UC03 [label="UC-03 用户注册/登录"];
+  UC04 [label="UC-04 提交活动报名"];
+  UC05 [label="UC-05 查看我的报名"];
+  UC06 [label="UC-06 取消报名"];
+
+  UC07 [label="UC-07 创建活动"];
+  UC08 [label="UC-08 编辑活动"];
+  UC09 [label="UC-09 管理全部活动"];
+  UC10 [label="UC-10 审核报名"];
+  UC11 [label="UC-11 报名统计"];
+  UC12 [label="UC-12 用户管理"];
+
+  user -- UC01;
+  user -- UC02;
+  user -- UC03;
+  user -- UC04;
+  user -- UC05;
+  user -- UC06;
+
+  admin -- UC03;
+  admin -- UC01;
+  admin -- UC02;
+  admin -- UC07;
+  admin -- UC08;
+  admin -- UC09;
+  admin -- UC10;
+  admin -- UC11;
+  admin -- UC12;
+}

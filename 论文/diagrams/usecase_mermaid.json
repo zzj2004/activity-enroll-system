@@ -1,0 +1,5 @@
+﻿{
+  "code": "graph LR\n  U[用户]\n  A[管理员]\n\n  U --> UC01[浏览活动列表]\n  U --> UC02[查看活动详情]\n  U --> UC03[用户登录]\n  U --> UC04[提交活动报名]\n  U --> UC05[查看我的报名]\n  U --> UC06[取消报名]\n\n  A --> UC03\n  A --> UC07[创建活动]\n  A --> UC08[编辑活动]\n  A --> UC09[查看全部活动]\n  A --> UC10[审核报名]\n  A --> UC11[查看报名统计]\n  A --> UC12[用户管理]\n",
+  "mermaid": { "theme": "default" },
+  "backgroundColor": "white"
+}
